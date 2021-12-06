@@ -6,7 +6,7 @@ Install this project via one of package managers:
 * [npm](https://www.npmjs.com) - [`npm install @hermajan/countdown`](https://www.npmjs.com/package/@hermajan/countdown)
 
 ## Usage
-* Add HTML tag in your page. You can add more than one, Countdown is will be bound on elements with defined class. Insert it in page like this:
+* Add HTML tag in your page. You can add more than one, Countdown will be bound on elements with defined class. Insert it in page like this:
 ```html
  <time class="countdown" data-lang="en" datetime="2021-12-21T15:16" data-remains="Remains" data-after="." data-ended="The event is over.">2021-12-21T15:16</time>
 ```
