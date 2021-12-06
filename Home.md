@@ -26,15 +26,20 @@ Install this project via one of package managers:
 
 * Start countdown in one of these ways:
   * include starter:
+  
     ```html
     <script src="vendor/hermajan/countdown/src/start.js"></script> <!--  installation via Composer -->
     <script src="node_modules/@hermajan/countdown/src/start.js"></script> <!--  installation via npm -->
     ```
+  
   * in your JavaScript:
+  
     ```html
     <script>startCountdowns();</script>
     ```
+  
   * with definition of your defined class, e.g. `"my-countdown-class"`:
+  
     ```html
     <script>startCountdowns("my-countdown-class");</script>
     ```
